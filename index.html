@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador Orbital - Sistema Completo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="sidebar">
+        <h1>Sistema Solar N-Cuerpos</h1>
+        <p class="subtitle">Simulación de estabilidad orbital y perturbación gravitatoria</p>
+        
+        <button id="btn-pause" class="btn">Pausar</button>
+        <button id="btn-reset" class="btn btn-reset">Reiniciar Órbita</button>
+
+        <h2>Constantes Básicas</h2>
+        <div class="data-panel">
+            <div class="data-item"><span class="label">Masa Sol:</span><span class="value">1.989×10³⁰ kg</span></div>
+            <div class="data-item"><span class="label">Tiempo:</span><span class="value" id="val-days">0 días</span></div>
+        </div>
+
+        <h2>1. Mercurio</h2>
+        <div class="data-panel">
+            <div class="data-item"><span class="label">Fuerza Neta:</span><span class="value" id="val-f-mercurio">0 N</span></div>
+            <div class="data-item"><span class="label">Velocidad:</span><span class="value" id="val-v-mercurio">0 m/s</span></div>
+        </div>
+
+        <h2>2. Venus</h2>
+        <div class="data-panel">
+            <div class="data-item"><span class="label">Fuerza Neta:</span><span class="value" id="val-f-venus">0 N</span></div>
+            <div class="data-item"><span class="label">Velocidad:</span><span class="value" id="val-v-venus">0 m/s</span></div>
+        </div>
+
+        <h2>3. Tierra</h2>
+        <div class="data-panel">
+            <div class="data-item"><span class="label">Fuerza Neta:</span><span class="value" id="val-f-tierra">0 N</span></div>
+            <div class="data-item"><span class="label">Velocidad:</span><span class="value" id="val-v-tierra">0 m/s</span></div>
+        </div>
+
+        <h2>4. Marte</h2>
+        <div class="data-panel">
+            <div class="data-item"><span class="label">Fuerza Neta:</span><span class="value" id="val-f-marte">0 N</span></div>
+            <div class="data-item"><span class="label">Velocidad:</span><span class="value" id="val-v-marte">0 m/s</span></div>
+        </div>
+
+        <h2>5. Júpiter</h2>
+        <div class="data-panel">
+            <div class="data-item"><span class="label">Fuerza Neta:</span><span class="value" id="val-f-jupiter">0 N</span></div>
+            <div class="data-item"><span class="label">Velocidad:</span><span class="value" id="val-v-jupiter">0 m/s</span></div>
+        </div>
+
+        <h2>6. Saturno</h2>
+        <div class="data-panel">
+            <div class="data-item"><span class="label">Fuerza Neta:</span><span class="value" id="val-f-saturno">0 N</span></div>
+            <div class="data-item"><span class="label">Velocidad:</span><span class="value" id="val-v-saturno">0 m/s</span></div>
+        </div>
+
+        <h2>7. Urano</h2>
+        <div class="data-panel">
+            <div class="data-item"><span class="label">Fuerza Neta:</span><span class="value" id="val-f-urano">0 N</span></div>
+            <div class="data-item"><span class="label">Velocidad:</span><span class="value" id="val-v-urano">0 m/s</span></div>
+        </div>
+
+        <h2>8. Neptuno</h2>
+        <div class="data-panel">
+            <div class="data-item"><span class="label">Fuerza Neta:</span><span class="value" id="val-f-neptuno">0 N</span></div>
+            <div class="data-item"><span class="label">Velocidad:</span><span class="value" id="val-v-neptuno">0 m/s</span></div>
+        </div>
+    </div>
+
+    <div id="canvas-container">
+        <div class="watermark">Simulación Estable de 8 Planetas (Leyes de Newton y Gravitación)</div>
+        <canvas id="simCanvas"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #080b11;
+    color: #e2e8f0;
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Panel de Controles Lateral */
+#sidebar {
+    width: 320px;
+    min-width: 320px; /* Asegurar que no se encoja */
+    background-color: #0f141c;
+    border-right: 1px solid #1e293b;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Reducido un poco para que quepa todo */
+    overflow-y: auto; /* Scroll si el contenido es muy alto */
+}
+
+h1 {
+    font-size: 1.4rem;
+    color: #38bdf8;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 0.8rem; 
+    color: #64748b; 
+    text-align: center;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 0.95rem;
+    color: #94a3b8;
+    border-bottom: 1px solid #1e293b;
+    padding-bottom: 5px;
+    margin-top: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.data-panel {
+    background-color: #1e293b;
+    border-radius: 8px;
+    padding: 12px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.85rem;
+}
+
+.data-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.data-item:last-child {
+    margin-bottom: 0;
+}
+
+.label {
+    color: #94a3b8;
+}
+
+.value {
+    color: #34d399;
+    font-weight: bold;
+}
+
+.btn {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+    width: 100%;
+}
+
+.btn:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-reset {
+    background-color: #475569;
+}
+
+.btn-reset:hover {
+    background-color: #334155;
+}
+
+/* Área de Simulación */
+#canvas-container {
+    flex: 1;
+    position: relative;
+    background: radial-gradient(circle at center, #101726 0%, #05070c 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+canvas {
+    display: block;
+}
+
+.watermark {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    color: rgba(255, 255, 255, 0.15);
+    font-size: 0.75rem;
+    font-family: monospace;
+    pointer-events: none;
+}
